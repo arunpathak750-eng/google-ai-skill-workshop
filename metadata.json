@@ -1,0 +1,6 @@
+{
+  "name": "QuickResolve AI",
+  "description": "Instant AI customer resolution with zero-typing 1-tap clarification, live order tracking, and seamless human specialist handoff.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

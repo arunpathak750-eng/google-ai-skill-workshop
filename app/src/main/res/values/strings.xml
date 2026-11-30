@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">QuickResolve AI</string>
+    <string name="subtitle_actions">Quick Actions</string>
+    <string name="subtitle_assistant">Chat Assistant</string>
+    <string name="subtitle_tickets">Tickets &amp; History</string>
+    <string name="subtitle_guides">Self-Service Guides</string>
+    <string name="ticket_details_title">Ticket Details</string>
+    <string name="avg_reply_badge">Avg. reply: &lt; 3 sec</string>
+    <string name="history_label">History</string>
+    <string name="home_headline">How can we solve this fast?</string>
+    <string name="home_subheadline">Instant AI resolution with zero wait time and minimal typing.</string>
+    <string name="active_inquiry_label">ACTIVE INQUIRY</string>
+    <string name="priority_badge">Priority #1</string>
+    <string name="resume_cta">Resume</string>
+    <string name="quick_actions_title">Quick Actions</string>
+    <string name="tap_to_trigger">Tap to trigger</string>
+    <string name="common_topics_title">Common Topics</string>
+    <string name="guaranteed_resolution_title">Guaranteed resolution</string>
+    <string name="guaranteed_resolution_subtitle">Escalates to a human manager if unsolved in 90s</string>
+    <string name="voice_or_tap_hint">Voice-first or 1-tap responses enabled</string>
+    <string name="home_input_placeholder">Ask or tap a topic...</string>
+    <string name="chat_input_placeholder">Reply or choose a suggestion...</string>
+    <string name="handoff_input_placeholder">Ask something else or type details...</string>
+    <string name="human_agent">Human Agent</string>
+    <string name="active_instant_ai">Active • Instant AI</string>
+    <string name="placeholder_ai_notice">Sample AI mode: Enable Firebase in AI Studio to connect live Gemini.</string>
+    <string name="nav_assistant">Assistant</string>
+    <string name="nav_actions">Actions</string>
+    <string name="nav_tickets">Tickets</string>
+    <string name="nav_guides">Guides</string>
+</resources>
